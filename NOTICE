@@ -1,0 +1,43 @@
+PaddleOCR korean_PP-OCRv5_mobile_rec (Apache-2.0)
+PaddlePaddle Authors의 모델에 한국어 합성 줄 이미지로 파인튜닝을 적용하고
+문자 사전을 확장했으며 ONNX로 변환하고 INT8로 양자화했습니다.
+
+PaddleOCR PP-OCRv5_mobile_det (Apache-2.0)
+https://huggingface.co/PaddlePaddle/PP-OCRv5_mobile_det
+PaddlePaddle의 원본 글자 검출 모델을 추가 학습이나 양자화 없이 ONNX opset 17로 변환했습니다.
+
+웹 버전은 모델의 CTC 해독 결과에 자릿수 구분 쉼표 뒤 공백을 제거하는 후처리를 적용합니다.
+
+학습 말뭉치 일부는 한국어 위키백과 기여자들의 문서에서 발췌 및 가공했습니다.
+https://ko.wikipedia.org/  CC BY-SA 4.0 https://creativecommons.org/licenses/by-sa/4.0/
+
+예제 이미지의 글꼴은 IBM Plex Sans KR Regular와 Bold입니다 (SIL OFL 1.1).
+합성 렌더링에 쓰인 OFL 글꼴에는 Gothic A1, Gowun Batang, Gowun Dodum,
+Hahmlet, IBM Plex Sans KR, Nanum Gothic, Nanum Myeongjo, NanumSquare,
+NanumSquareRound, NanumBarunGothic, Noto Sans KR, Noto Serif KR, Song Myung,
+Lato, Carlito가 있습니다. 그 밖에 백묵 바탕·굴림·돋움, 은바탕·은돋움·은그래픽·
+은신문, DejaVu Sans, FreeSans, FreeSerif, Symbola는 각 글꼴의 별도 라이선스를
+따릅니다. 글꼴 파일이나 말뭉치 자체는 배포하지 않습니다.
+
+onnxruntime-web (ONNX Runtime Web)
+MIT License
+
+Copyright (c) Microsoft Corporation
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
